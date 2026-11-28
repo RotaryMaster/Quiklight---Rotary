@@ -1,0 +1,5 @@
+# W05.3 Windows compatibility candidate — 2026-11-28
+
+W05 Rust: Windows build succeeded, 35 tests passed, config validated (2 strips, 6 segments), DXGI enumerated 1280x720 and 1920x1080. GUI activation blocked after 114 tests (6 failures, 15 errors, 1 skip). No successful installation claimed.
+
+W05.3 fixes CRLF TOML table recognition and root edits, validates edited root values, uses explicit UTF-8, handles symlink privilege errors in tests, and tests Linux rollback algorithm with injected mocks while retaining Windows native rollback guard. VD protection refuses start/restart when rule enabled and Windows sensor unavailable. Native VD sensor and GUI rollback remain pending. Local test result: 130 discovered, 118 passed, 12 skipped, zero failures; Windows rerun pending. Patch reuses the successful Rust binary and existing test venv, uses isolated test configuration and exact file hashes. W05 activation remains conditional on passing tests and existing-process/autostart conflict checks. Linux C03 stable remains unchanged. Private configurations and presets not published.
