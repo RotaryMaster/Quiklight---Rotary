@@ -4,11 +4,11 @@
 
 **Platforms:** Linux (**Bazzite KDE Plasma / Wayland**, including **Gamescope Gaming Mode**) and **Windows**. The project targets both systems; compatibility is not identical or equally validated.
 
-> **Current working Linux baseline: v0.3.5.1**, confirmed by the maintainer on Bazzite KDE on **21 November 2026**, using two ROBOBLOQ 65-LED controllers. **Known issue: intermittent physical white flashes are not resolved** (at least one observed after installation). This is an installed and working local build, **not** a published reproducible GitHub Release.
+> **Current Linux baseline: C03 Stable (Rust v0.29.0), user-approved 28 November 2026.**
 >
-> **Windows current stable MultiStrip release: not confirmed.** Dedicated capture, HID and GUI paths exist, but v0.3.5.x and related Gamescope features have not been validated on Windows. Never infer Windows feature parity from Linux success.
+> **Windows: W05 parity candidate delivered; compilation and hardware validation pending.**
 >
-> **Next version: v0.3.5.2 (EXPERIMENTAL)**: Tuya/LumaSync-style automation and exceptions plus native UDP simracing telemetry. Python logic tests passed; Rust build, GUI integration and real gameplay testing are **pending**.
+> Historical milestones below are retained for reference; see the C03/W05 update.
 
 ## Overview and origin
 
@@ -134,3 +134,11 @@ This is a community fork. Preserve upstream copyright/license attribution, avoid
 ## Session recovery update — 23 November 2026
 
 The maintainer reports the v28 patch resolved KDE ↔ Gamescope switching on Bazzite. It replaces the legacy stacked session drop-ins with `50-sessao-v28.conf` and forces complete process restart on compositor change. See [v28 session recovery and calibration findings](docs/QUIKLIGHT-SESSION-V28.md). This is a local fix, not a standalone release or Windows validation. Earlier session-drop-in descriptions above are historical for pre-v28 installations.
+
+## C03 Stable Linux / Windows Parity W05 — 28 November 2026
+
+**Linux:** user-approved C03 Stable, Rust v0.29.0, Stage02-v0.5.9.4-area-amostragem GUI. Installed binary SHA256: `b26d46bc0b5b11b97777e2817393cc57a2a30bcaf9febbcd52843ba6ad874504`. Includes V28, P01, B02, B04, B05/B05.1, C02.2 and C03. User confirmed reduced dark-scene flicker, no inappropriate red in reproduced scenes, strip 2 stability, natural intermediate colors and smooth transitions. White fine calibration, legitimate red verification, final CPU measurement and full C03 session regression remain open. C03 applies only to device 0 with individual calibration; device 1 unchanged. See [C03 stable details](docs/QUIKLIGHT-C03-STABLE.md).
+
+**Windows:** W01–W05 candidate packages delivered in development conversation, not a validated release. W01 exported full setup and nine prior presets plus current preset; W02 Rust candidate with C02.2/C03, DXGI, QLV3 and independent HID recovery; W03 Stage02 GUI; W04 native management candidate; W05 consolidated PowerShell installer with compilation, tests, explicit two-controller binding, backup and rollback. W06 Windows build and physical validation pending. Existing autostart migration and Virtual Desktop exceptions remain pending. Do not treat Linux-specific compositor fixes as Windows features. No claim of a public downloadable W05 release or of committed complete candidate source is made. Private configuration and personal presets must not be published.
+
+Linux export helper: [source transfer](tools/quiklight-c03-windows-export.sh). Windows installer delivered separately as QuikLight-C03-W05-Instalador-Windows.zip. Preserve prior Windows startup/shutdown integration until tested.
