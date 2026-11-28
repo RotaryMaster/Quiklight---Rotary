@@ -37,3 +37,11 @@ These are locally tested development revisions, **not equivalent to Windows comp
 - Consolidate session drop-ins and wait for live compositor before restart.
 - Document individual calibration correction for dark green rendered red on lower LEDs.
 - [Technical details and rollback caveats](QUIKLIGHT-SESSION-V28.md). No standalone release or Windows certification claimed.
+
+## C03 Stable Linux / Windows Parity W05 — 28 November 2026
+
+**Linux:** user-approved C03 Stable, Rust v0.29.0, Stage02-v0.5.9.4-area-amostragem GUI. Installed binary SHA256: `b26d46bc0b5b11b97777e2817393cc57a2a30bcaf9febbcd52843ba6ad874504`. Includes V28, P01, B02, B04, B05/B05.1, C02.2 and C03. User confirmed reduced dark-scene flicker, no inappropriate red in reproduced scenes, strip 2 stability, natural intermediate colors and smooth transitions. White fine calibration, legitimate red verification, final CPU measurement and full C03 session regression remain open. C03 applies only to device 0 with individual calibration; device 1 unchanged. See [C03 stable details](QUIKLIGHT-C03-STABLE.md).
+
+**Windows:** W01–W05 candidate packages delivered in development conversation, not a validated release. W01 exported full setup and nine prior presets plus current preset; W02 Rust candidate with C02.2/C03, DXGI, QLV3 and independent HID recovery; W03 Stage02 GUI; W04 native management candidate; W05 consolidated PowerShell installer with compilation, tests, explicit two-controller binding, backup and rollback. W06 Windows build and physical validation pending. Existing autostart migration and Virtual Desktop exceptions remain pending. Do not treat Linux-specific compositor fixes as Windows features. No claim of a public downloadable W05 release or of committed complete candidate source is made. Private configuration and personal presets must not be published.
+
+Linux export helper: [source transfer](../tools/quiklight-c03-windows-export.sh). Windows installer delivered separately as QuikLight-C03-W05-Instalador-Windows.zip. Preserve prior Windows startup/shutdown integration until tested.
