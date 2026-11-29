@@ -7,3 +7,7 @@ W073 candidate reuses a hash-verified W071 executable in a separate Program File
 ## Scope closure — pre-login lighting retired
 
 User explicitly requested removing pre-login lighting as unnecessary. W073 is withdrawn from the recommended installation path; do not install it. Final intended Windows startup is W072 interactive logon task, starting the managed W071 backend before the GUI, with W063 validated capture cadence. Preserve C03/C02.2, presets and Linux. User was provided a reversible PowerShell procedure to export the existing legacy boot task XML and disable only `Quiklight - Iluminacao no boot`; no executable deletion or backend interruption. Execution and final physical boot behavior are not yet confirmed. The legacy login remains disabled. No additional pre-login development planned; other previously documented incomplete features are not represented as validated or implemented.
+
+## Final task-state confirmation
+
+User execution output confirms PRE_LOGIN_DESATIVADO, backup created, legacy boot task Disabled, legacy interactive login Disabled, and C03 W072 login task Ready. Existing backend and GUI preserved. W073 is retired; no pre-login lighting required. W072 is the consolidated configuration for this phase, combining W063 validated capture, W071 native shutdown and W072 login. Physical behavior on a subsequent boot after disabling the legacy task has not been independently observed. No general full-feature stable release or complete source publication implied. Other unresolved parity items remain outside this closure. Linux unchanged.
